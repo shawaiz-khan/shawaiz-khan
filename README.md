@@ -39,29 +39,6 @@ I'm always open to collaborations, challenges, and innovative projects that test
 
 ---
 
-### `FEATURED.WORK`
-
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [Tectum](https://www.heyshawaiz.com/apps/tectum) ([Google Play](https://play.google.com/store/apps/details?id=com.tectum.app)) | Offline invoice maker for Android that creates PDF invoices with no account and no ads | Flutter, Dart, Riverpod, SQLite |
-| [Quivant](https://www.heyshawaiz.com/apps/quivant) | AI support email routing web app for small support teams (in development) | Next.js, TypeScript, Express, PostgreSQL, Python |
-| [WS Creations](https://www.heyshawaiz.com/work/wscreations) ([live](https://ws-creations.vercel.app/)) | E-commerce store with nine categories and WhatsApp ordering | Next.js, TypeScript, Cloudinary |
-| [Sizgro Store](https://www.heyshawaiz.com/work/sizgro) ([code](https://github.com/shawaiz-khan/sizgro)) | Native Android grocery app for shoppers and sellers | Java, XML, Firebase |
-
-See all [web and mobile app case studies](https://www.heyshawaiz.com/work).
-
----
-
-### `OPEN.SOURCE`
-
-- [Roofr](https://github.com/shawaiz-khan/roofr): real estate website built with Next.js, TypeScript and MongoDB
-- [Zenix](https://github.com/shawaiz-khan/zenix): real-time event and notification platform on the MERN stack with Socket.io
-- [QuickCSV](https://github.com/shawaiz-khan/quickcsv): React Chrome extension that saves text as a CSV file, on the [Chrome Web Store](https://chromewebstore.google.com/detail/quickcsv/cphmgiababalplkfbjmmedegliplable)
-- [Prioritx](https://github.com/shawaiz-khan/prioritx): full stack to-do list app with React, Node.js, Express and MongoDB
-- [Sorting Visualizer](https://github.com/shawaiz-khan/sorting-visualizer): sorting algorithms in C++ and WebAssembly with a React interface
-
----
-
 ### `SERVICES`
 
 - [Website and web app development](https://www.heyshawaiz.com/services/web-apps): fast sites, sign-ups, payments and admin areas
