@@ -48,19 +48,6 @@ I'm always open to collaborations, challenges, and innovative projects that test
 
 ---
 
-### `FAQ`
-
-**Is Shawaiz Khan available for freelance work?**
-Yes. [Send a message](https://www.heyshawaiz.com/contact) or [book a free 30-minute call](https://calendly.com/heyshawaiz/30min).
-
-**What does Shawaiz build?**
-Websites, web apps, e-commerce stores, Android and iOS apps, and AI integrations.
-
-**Which technologies does Shawaiz use?**
-Mainly Next.js, React, TypeScript, Node.js and MongoDB for the web, React Native and Flutter for mobile, and OpenAI, Claude and Python for AI work.
-
----
-
 ### `BUILD.FOCUS`
 
 ```js
