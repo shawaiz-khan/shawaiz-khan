@@ -1,8 +1,18 @@
 <div align="center">
-  <img src="https://github.com/shawaiz-khan/shawaiz-khan/blob/main/banner_1.png" alt="Intro Banner" width="100%" />
+  <img src="https://github.com/shawaiz-khan/shawaiz-khan/blob/main/banner_1.png" alt="Shawaiz Khan, freelance web, mobile and AI developer" width="100%" />
 </div>
 
 <br>
+
+<div align="center">
+
+# Shawaiz Khan: Freelance Web, Mobile & AI Developer
+
+Full stack software engineer in Pakistan building websites, web apps, Android and iOS apps, and AI tools with Next.js, React, TypeScript, Node.js, React Native and Flutter.
+
+[Portfolio](https://www.heyshawaiz.com/) · [About](https://www.heyshawaiz.com/about) · [Case studies](https://www.heyshawaiz.com/work) · [Apps](https://www.heyshawaiz.com/apps) · [Services](https://www.heyshawaiz.com/services) · [Contact](https://www.heyshawaiz.com/contact) · [Book a free 30-minute call](https://calendly.com/heyshawaiz/30min)
+
+</div>
 
 <div align="center">
 
@@ -26,6 +36,51 @@ Lately, I've been exploring **AI engineering** and **AI integration** to build i
 I'm always open to collaborations, challenges, and innovative projects that test creative boundaries. If you're building something impactful, I'd love to be part of it.
 
 **Email:** [shawaizkhan.biz@gmail.com](mailto:shawaizkhan.biz@gmail.com) or [info@heyshawaiz.com](mailto:info@heyshawaiz.com) · **Portfolio:** [heyshawaiz.com](https://heyshawaiz.com/)
+
+---
+
+### `FEATURED.WORK`
+
+| Project | What it is | Built with |
+| --- | --- | --- |
+| [Tectum](https://www.heyshawaiz.com/apps/tectum) ([Google Play](https://play.google.com/store/apps/details?id=com.tectum.app)) | Offline invoice maker for Android that creates PDF invoices with no account and no ads | Flutter, Dart, Riverpod, SQLite |
+| [Quivant](https://www.heyshawaiz.com/apps/quivant) | AI support email routing web app for small support teams (in development) | Next.js, TypeScript, Express, PostgreSQL, Python |
+| [WS Creations](https://www.heyshawaiz.com/work/wscreations) ([live](https://ws-creations.vercel.app/)) | E-commerce store with nine categories and WhatsApp ordering | Next.js, TypeScript, Cloudinary |
+| [Sizgro Store](https://www.heyshawaiz.com/work/sizgro) ([code](https://github.com/shawaiz-khan/sizgro)) | Native Android grocery app for shoppers and sellers | Java, XML, Firebase |
+
+See all [web and mobile app case studies](https://www.heyshawaiz.com/work).
+
+---
+
+### `OPEN.SOURCE`
+
+- [Roofr](https://github.com/shawaiz-khan/roofr): real estate website built with Next.js, TypeScript and MongoDB
+- [Zenix](https://github.com/shawaiz-khan/zenix): real-time event and notification platform on the MERN stack with Socket.io
+- [QuickCSV](https://github.com/shawaiz-khan/quickcsv): React Chrome extension that saves text as a CSV file, on the [Chrome Web Store](https://chromewebstore.google.com/detail/quickcsv/cphmgiababalplkfbjmmedegliplable)
+- [Prioritx](https://github.com/shawaiz-khan/prioritx): full stack to-do list app with React, Node.js, Express and MongoDB
+- [Sorting Visualizer](https://github.com/shawaiz-khan/sorting-visualizer): sorting algorithms in C++ and WebAssembly with a React interface
+
+---
+
+### `SERVICES`
+
+- [Website and web app development](https://www.heyshawaiz.com/services/web-apps): fast sites, sign-ups, payments and admin areas
+- [Mobile app development](https://www.heyshawaiz.com/services/mobile-apps): Android and iOS apps, taken through to a store launch
+- [AI and automation](https://www.heyshawaiz.com/services/ai-automation): chat that answers from your data, document processing and connected tools
+- [Website rescue, fixes and hosting](https://www.heyshawaiz.com/services/website-rescue): taking over slow, broken or abandoned products
+
+---
+
+### `FAQ`
+
+**Is Shawaiz Khan available for freelance work?**
+Yes. [Send a message](https://www.heyshawaiz.com/contact) or [book a free 30-minute call](https://calendly.com/heyshawaiz/30min).
+
+**What does Shawaiz build?**
+Websites, web apps, e-commerce stores, Android and iOS apps, and AI integrations.
+
+**Which technologies does Shawaiz use?**
+Mainly Next.js, React, TypeScript, Node.js and MongoDB for the web, React Native and Flutter for mobile, and OpenAI, Claude and Python for AI work.
 
 ---
 
@@ -80,7 +135,7 @@ const focus = {
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shawaiz-khan/shawaiz-khan/output/snake.svg" />
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shawaiz-khan/shawaiz-khan/output/snake-light.svg" />
-    <img src="https://raw.githubusercontent.com/shawaiz-khan/shawaiz-khan/output/snake.svg" alt="Snake Animation" />
+    <img src="https://raw.githubusercontent.com/shawaiz-khan/shawaiz-khan/output/snake.svg" alt="Shawaiz Khan GitHub contribution graph animation" />
   </picture>
 </div>
 
