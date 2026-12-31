@@ -46,8 +46,7 @@ I'm always open to collaborations, challenges, and innovative projects that test
   <br>
   <strong>This is Hex, my little robot sidekick.</strong>
   <br><br>
-  Hex is the face of my work, mostly because I don't look as good in a cape.<br>
-  Everything I build gets its own Hex, with a different color and logo.
+  Hex is the face of my work, mostly because I don't look as good in a cape.
   <br><br>
   <a href="https://heyshawaiz.com/#hex">Come say hi</a>
 </div>
