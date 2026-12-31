@@ -44,8 +44,12 @@ I'm always open to collaborations, challenges, and innovative projects that test
 <div align="center">
   <a href="https://heyshawaiz.com/#hex"><img src="./assets/hex/happy.svg" alt="Hex, a caped robot with a hexagonal head, giving a thumbs up" width="420" /></a>
   <br>
-  Hex is the face of what I build. Every product I make gets its own Hex,<br>
-  in its own color and with its own logo on the chest.
+  <strong>This is Hex, my little robot sidekick.</strong>
+  <br><br>
+  Hex is the face of my work, mostly because I don't look as good in a cape.<br>
+  Everything I build gets its own Hex, with a different color and logo.
+  <br><br>
+  <a href="https://heyshawaiz.com/#hex">Come say hi</a>
 </div>
 
 ---
