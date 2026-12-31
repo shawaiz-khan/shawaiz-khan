@@ -49,7 +49,7 @@ I'm always open to collaborations, challenges, and innovative projects that test
   Hex is the face of my work, mostly because I don't look as good in a cape.<br>
   I fix the bugs, Hex does the thumbs up.
   <br><br>
-  <a href="https://heyshawaiz.com/#hex">Come say hi</a>
+  <a href="https://heyshawaiz.com/#hex"><img src="https://img.shields.io/badge/COME%20SAY%20HI-ffbc51?style=for-the-badge&amp;logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjMiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIGQ9Ik0xMiAyLjUgMjAuNSA3LjJ2OS42TDEyIDIxLjUgMy41IDE2LjhWNy4yeiIvPjxwYXRoIHN0cm9rZT0iIzAwMCIgc3Ryb2tlLXdpZHRoPSIyLjQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZD0iTTkuMyAxMC44djIuNE0xNC43IDEwLjh2Mi40Ii8%2BPC9zdmc%2B" alt="Come say hi to Hex"></a>
 </div>
 
 ---
