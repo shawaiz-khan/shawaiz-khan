@@ -42,7 +42,7 @@ I'm always open to collaborations, challenges, and innovative projects that test
 ### `MEET.HEX`
 
 <div align="center">
-  <a href="https://heyshawaiz.com/#hex"><img src="./assets/hex/happy.svg" alt="Hex, a caped robot with a hexagonal head, giving a thumbs up" width="520" /></a>
+  <a href="https://heyshawaiz.com/#hex"><img src="./assets/hex/happy.svg" alt="Hex, a caped robot with a hexagonal head, giving a thumbs up" width="420" /></a>
   <br>
   <strong>Hi, I'm Hex.</strong>
   <br><br>
