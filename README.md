@@ -39,6 +39,19 @@ I'm always open to collaborations, challenges, and innovative projects that test
 
 ---
 
+### `MEET.HEX`
+
+<div align="center">
+  <a href="https://heyshawaiz.com/#hex"><img src="./assets/hex/happy.svg" alt="Hex, a caped robot with a hexagonal head, giving a thumbs up" width="520" /></a>
+  <br>
+  <strong>Hi, I'm Hex.</strong>
+  <br><br>
+  Hex is the face of what I build. Every product I make gets its own Hex,<br>
+  in its own color and with its own logo on the chest.
+</div>
+
+---
+
 ### `SERVICES`
 
 - [Website and web app development](https://www.heyshawaiz.com/services/web-apps): fast sites, sign-ups, payments and admin areas
