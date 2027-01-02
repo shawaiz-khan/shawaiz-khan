@@ -47,7 +47,7 @@ I'm always open to collaborations, challenges, and innovative projects that test
   <strong>This is Hex, my little robot sidekick.</strong>
   <br><br>
   Hex is the face of my work, mostly because I don't look as good in a cape.<br>
-  I fix the bugs, Hex does the thumbs up.
+  I fix the bugs, Hex does the thumbs up. I think.
   <br><br>
   <a href="https://heyshawaiz.com/#hex"><img src="./assets/buttons/come-say-hi.svg" alt="Come say hi to Hex"></a>
 </div>
