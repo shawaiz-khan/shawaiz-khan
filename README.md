@@ -19,7 +19,7 @@ Full stack software engineer in Pakistan building websites, web apps, Android an
 <a href="https://heyshawaiz.com/" target="_blank"><img src="./assets/buttons/portfolio.svg" alt="Portfolio"></a>
 <a href="https://www.linkedin.com/in/heyshawaiz/" target="_blank"><img src="./assets/buttons/linkedin.svg" alt="LinkedIn"></a>
 <a href="https://instagram.com/heyshawaiz" target="_blank"><img src="./assets/buttons/instagram.svg" alt="Instagram"></a>
-<a href="mailto:shawaizkhan.biz@gmail.com"><img src="./assets/buttons/email.svg" alt="Email"></a>
+<a href="mailto:heyshawaiz@gmail.com"><img src="./assets/buttons/email.svg" alt="Email"></a>
 
 </div>
 
@@ -35,7 +35,7 @@ Lately, I've been exploring **AI engineering** and **AI integration** to build i
 
 I'm always open to collaborations, challenges, and innovative projects that test creative boundaries. If you're building something impactful, I'd love to be part of it.
 
-**Email:** [shawaizkhan.biz@gmail.com](mailto:shawaizkhan.biz@gmail.com) or [info@heyshawaiz.com](mailto:info@heyshawaiz.com) · **Portfolio:** [heyshawaiz.com](https://heyshawaiz.com/)
+**Email:** [heyshawaiz@gmail.com](mailto:heyshawaiz@gmail.com) or [info@heyshawaiz.com](mailto:info@heyshawaiz.com) · **Portfolio:** [heyshawaiz.com](https://heyshawaiz.com/)
 
 ---
 
@@ -128,7 +128,7 @@ Thanks for visiting! Let's connect and build something extraordinary together.
 
 <a href="https://www.linkedin.com/in/heyshawaiz/" target="_blank"><img src="./assets/buttons/linkedin.svg" alt="LinkedIn"></a>
 <a href="https://instagram.com/heyshawaiz" target="_blank"><img src="./assets/buttons/instagram.svg" alt="Instagram"></a>
-<a href="mailto:shawaizkhan.biz@gmail.com"><img src="./assets/buttons/email.svg" alt="Email"></a>
+<a href="mailto:heyshawaiz@gmail.com"><img src="./assets/buttons/email.svg" alt="Email"></a>
 <a href="mailto:info@heyshawaiz.com"><img src="./assets/buttons/secondary-email.svg" alt="Secondary Email"></a>
 <a href="https://heyshawaiz.com/" target="_blank"><img src="./assets/buttons/portfolio.svg" alt="Portfolio"></a>
 
